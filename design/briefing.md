@@ -43,7 +43,7 @@ Não mostrar (empresa remota). Sem mapa.
 ## 6. Contato
 
 - **Telefone para ligação:** não há (sem link tel:).
-- **WhatsApp:** (49) 99812-9876, número **provisório** ("por enquanto"). Link: `https://wa.me/5549998129876`. Centralizar o número em um único lugar no JS/HTML para facilitar a troca. Não exibir cidade/estado por causa do DDD.
+- **WhatsApp:** (49) 99988-6598 (número do Kauan, definitivo desde 01/12/2026). Link: `https://wa.me/5549999886598`. Centralizar o número em um único lugar no JS/HTML para facilitar a troca. Não exibir cidade/estado por causa do DDD.
 - **Mensagem padrão do WhatsApp:** uma mensagem por serviço. Propostas (texto novo, para aprovação):
   - Geral: "Olá! Vi o site da JK Software e quero conversar sobre um projeto."
   - Sistemas: "Olá! Vi o site da JK Software e quero um orçamento de sistema sob medida."
@@ -121,7 +121,7 @@ Não há fotos de equipe, escritório ou projetos. Imagens recortadas são peque
 
 ## Pendências (A CONFIRMAR COM O CLIENTE)
 
-1. Número definitivo do WhatsApp (o atual, (49) 99812-9876, é provisório).
+1. Número do WhatsApp: definido, (49) 99988-6598 (do Kauan).
 2. ~~E-mail~~ (resolvido: contato@jksoftware.com.br).
 3. Descrições finais dos serviços (o agente redige propostas).
 4. Diferenciais sugeridos pelo agente (validar ou remover).

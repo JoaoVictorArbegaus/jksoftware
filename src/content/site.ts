@@ -1,7 +1,7 @@
 // Todo o conteúdo da landing: textos, serviços, depoimentos e links. Fonte: design/briefing.md.
 
-// PLACEHOLDER: número PROVISÓRIO informado pelo cliente, (49) 99812-9876. Formato 55 + DDD + número.
-export const WHATSAPP_NUMERO = '5549998129876';
+// Número do WhatsApp do Kauan, (49) 99988-6598. Formato 55 + DDD + número.
+export const WHATSAPP_NUMERO = '5549999886598';
 export const EMAIL = 'contato@jksoftware.com.br';
 
 export type TipoProjeto = 'geral' | 'sistemas' | 'sites' | 'automacao';
