@@ -79,6 +79,6 @@ O código foi obtido com `npx shadcn@latest view <componente>` (sem `add`, para 
 
 ## Antes de publicar
 
-- Trocar o número provisório do WhatsApp em `src/content/site.ts`.
+- Número do WhatsApp definido (Kauan) em `src/content/site.ts`; publicado em 01/12/2026.
 - Os depoimentos são **fictícios** (marcados com `PLACEHOLDER`): substituir por depoimentos reais autorizados.
 - Domínio usado no `<head>`: `https://jksoftware.com.br/`. As imagens de Open Graph e JSON-LD apontam para `/img/...`.
